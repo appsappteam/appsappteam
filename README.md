@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-AppSapp is a creative web and app design agency delivering modern websites, mobile apps, and digital solutions that help businesses grow and stand out online.
+At AppSapp, we craft stunning, high-performance websites and mobile apps that empower brands to grow online. Whether it’s a responsive website or a cutting-edge mobile app, we ensure every project reflects innovation & functionality and delivers your brand’s goals in the digital realm.
